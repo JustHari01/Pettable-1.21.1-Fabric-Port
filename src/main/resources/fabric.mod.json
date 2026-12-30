@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pettable",
+  "version": "${version}",
+  "name": "Pettable (UNOFFICIAL)",
+  "description": "Pet all friendly creatures!",
+  "authors": [
+    "Ellivers"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Pettable-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "modmenu": [
+      "net.ellivers.pettable.config.ModMenuEntry"
+    ],
+    "main": [
+      "net.ellivers.pettable.Pettable"
+    ],
+    "client": [
+      "net.ellivers.pettable.client.PettableClient"
+    ]
+  },
+  "mixins": [
+    "pettable.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.14",
+    "java": ">=21",
+    "fabric-api": "*",
+    "midnightlib": ">=1.7.5"
+  },
+  "contributors": [
+    "JustHari01"
+  ],
+  "suggests": {
+    "modmenu": "*"
+  }
+}
